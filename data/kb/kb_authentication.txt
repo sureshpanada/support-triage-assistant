@@ -1,0 +1,7 @@
+KB-001 Password Reset Procedure
+
+1. Verify username.
+2. Clear browser cache.
+3. Request a new password reset link.
+4. Check spam folder.
+5. Contact Support L1 if issue persists.

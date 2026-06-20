@@ -1,0 +1,6 @@
+KB-004 Application Error Handling
+
+1. Capture error message.
+2. Collect logs.
+3. Check application status page.
+4. Escalate to Engineering Team.

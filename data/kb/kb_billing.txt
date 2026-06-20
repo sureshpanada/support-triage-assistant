@@ -1,0 +1,6 @@
+KB-003 Billing Support
+
+1. Verify transaction ID.
+2. Check payment gateway logs.
+3. Refund duplicate transactions.
+4. Escalate to Finance Team if required.

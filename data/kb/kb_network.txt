@@ -1,0 +1,7 @@
+KB-002 VPN Troubleshooting
+
+1. Verify internet connectivity.
+2. Restart VPN client.
+3. Verify VPN credentials.
+4. Reconnect.
+5. Escalate to Network Team if unresolved.
